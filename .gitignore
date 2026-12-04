@@ -9,7 +9,25 @@
 *.gsheet
 *.gslides
 
+# Python / tooling caches and virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Local secrets — never committed
+.env
+.env.*
+
+# Pages build output (assembled by the workflow)
+_site/
+
 # Editor / temp
+.vscode/
+.idea/
 *~
 *.tmp
 Thumbs.db
@@ -21,6 +39,3 @@ reference/
 
 # Source RAWs for building render sets — large, and not part of the presets
 raw/
-
-# Local tooling: validation and the render pipeline. Kept on-disk only.
-scripts/

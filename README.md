@@ -28,12 +28,12 @@ Emulations of real film stocks and of camera makers' built-in looks.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="samples/fuji/Fujifilm%20-%20Velvia.jpg"><img src="samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg" width="100%"></a><br><b>Fuji</b><br><sub>camera film simulations + the film stocks they were named after<br><a href="presets/Fuji/README.md"><b>18 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/ilford/Ilford%20-%20HP5_Plus.jpg"><img src="samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg" width="100%"></a><br><b>Ilford</b><br><sub>British black & white stocks<br><a href="presets/Ilford/README.md"><b>1 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/kodak/Kodak%20-%20Portra_400.jpg"><img src="samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg" width="100%"></a><br><b>Kodak</b><br><sub>negative, slide and cine emulsions<br><a href="presets/Kodak/README.md"><b>14 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/fuji/Fujifilm%20-%20Velvia.jpg"><img src="samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg" width="100%" alt="Fuji family sample"></a><br><b>Fuji</b><br><sub>camera film simulations + the film stocks they were named after<br><a href="presets/Fuji/README.md"><b>18 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/ilford/Ilford%20-%20HP5_Plus.jpg"><img src="samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg" width="100%" alt="Ilford family sample"></a><br><b>Ilford</b><br><sub>British black & white stocks<br><a href="presets/Ilford/README.md"><b>1 preset →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/kodak/Kodak%20-%20Portra_400.jpg"><img src="samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg" width="100%" alt="Kodak family sample"></a><br><b>Kodak</b><br><sub>negative, slide and cine emulsions<br><a href="presets/Kodak/README.md"><b>14 presets →</b></a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="samples/leica/Leica-style%20-%20Chrome.jpg"><img src="samples/thumbs/leica/Leica-style%20-%20Chrome.jpg" width="100%"></a><br><b>Leica</b><br><sub>the aesthetic direction of Leica's in-camera Looks<br><a href="presets/Leica/README.md"><b>17 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/leica/Leica-style%20-%20Chrome.jpg"><img src="samples/thumbs/leica/Leica-style%20-%20Chrome.jpg" width="100%" alt="Leica family sample"></a><br><b>Leica</b><br><sub>the aesthetic direction of Leica's in-camera Looks<br><a href="presets/Leica/README.md"><b>17 presets →</b></a></sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -45,9 +45,9 @@ Looks of their own — not modelled on any film or camera.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="samples/landscape/Landscape%20-%20Storm_Sky.jpg"><img src="samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg" width="100%"></a><br><b>Landscape</b><br><sub>land-first colour — green as a subject, not a distraction<br><a href="presets/Landscape/README.md"><b>16 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/modern/Modern%20-%20Golden_Hour_Family.jpg"><img src="samples/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg" width="100%"></a><br><b>Modern Trends</b><br><sub>current editorial and social looks<br><a href="presets/Modern%20Trends/README.md"><b>11 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/personal/Vicuna_2026.jpg"><img src="samples/thumbs/personal/Vicuna_2026.jpg" width="100%"></a><br><b>Personal</b><br><sub>hand-built from single trips — not camera-agnostic<br><a href="presets/Personal/README.md"><b>2 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/landscape/Landscape%20-%20Storm_Sky.jpg"><img src="samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg" width="100%" alt="Landscape family sample"></a><br><b>Landscape</b><br><sub>land-first colour — green as a subject, not a distraction<br><a href="presets/Landscape/README.md"><b>16 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/modern/Modern%20-%20Golden_Hour_Family.jpg"><img src="samples/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg" width="100%" alt="Modern Trends family sample"></a><br><b>Modern Trends</b><br><sub>current editorial and social looks<br><a href="presets/Modern%20Trends/README.md"><b>11 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/personal/Vicuna_2026.jpg"><img src="samples/thumbs/personal/Vicuna_2026.jpg" width="100%" alt="Personal family sample"></a><br><b>Personal</b><br><sub>hand-built from single trips — not camera-agnostic<br><a href="presets/Personal/README.md"><b>2 presets →</b></a></sub></td>
 </tr>
 </table>
 
@@ -59,29 +59,33 @@ Looks of their own — not modelled on any film or camera.
 
 ## Install
 
-[Download a zip](https://github.com/hstockeb/film-simulations-and-presets/releases/latest) — everything, one half, or one family — and import it
-as it is, no need to unzip:
+[Download a zip](https://github.com/hstockeb/film-simulations-and-presets/releases/latest) — everything, one half (simulations or presets), or one family — and
+import it as it is, no need to unzip:
 
-- **Lightroom Classic:** Develop → Presets → right-click → *Import Presets*
-- **Lightroom:** Presets → ⋮ → *Import Presets*
+- **Lightroom Classic:** Develop → Presets panel → **+** → *Import Presets*
+- **Lightroom:** File → *Import Profiles & Presets*
 
-They sort themselves into folders in the Presets panel.
+They land in groups named after the family, e.g. *Kodak - Hernan*. Presets
+imported in Lightroom also sync to Lightroom on your phone.
 
 ## Using them
 
-1. **Set your white balance first.** The presets never touch it.
+1. **Apply the look, then set white balance.** Applying a look resets white
+   balance to *As Shot* (the camera's), undoing any change you made before.
 2. **Film simulations: expose first, then apply.** Like film, each has its own
    fixed contrast, so get the exposure right and let the film do the rest.
-3. **Presets adapt to the photo on their own.** The few marked *(no auto)* have
-   a deliberately faded or dark base — set the exposure by hand on those.
+3. **Landscape and Modern Trends presets set the exposure for you** (Auto Tone).
+   The ones marked *(no auto)*, and *Snow / Winter — Moody*, have a deliberately
+   faded or dark base: apply them first, then set the exposure by hand.
 4. **Dial the strength** with the *Amount* slider above the presets: around 75
    softens a look for portraits, 150 pushes a gentle one harder.
 
-Too warm or too cool? Lower the look's Amount rather than moving Temperature.
-On some cameras you may want to nudge a slider a few points — no more.
+Still too warm or too cool after white balance? The tint is part of the look:
+lower its Amount. On some cameras you may want to nudge a slider a few
+points — no more.
 
-Sharpening and noise reduction are left to you, so your own settings stay as
-they are.
+Sharpening, noise reduction and lens corrections are left to you, except in the
+two *Personal* presets.
 
 ## About the looks
 

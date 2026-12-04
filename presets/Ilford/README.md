@@ -13,10 +13,12 @@ Expose first, then apply — like film, it has its own fixed contrast.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="../../samples/ilford/Ilford%20-%20HP5_Plus.jpg"><img src="../../samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg" width="100%"></a><br><b>Ilford HP5 Plus</b><br><sub><a href="../../presets/Ilford/Monochrome/Ilford%20-%20HP5_Plus.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/ilford/Ilford%20-%20HP5_Plus.jpg"><img src="../../samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg" width="100%" alt="Ilford HP5 Plus"></a><br><b>Ilford HP5 Plus</b><br><sub><a href="../../presets/Ilford/Monochrome/Ilford%20-%20HP5_Plus.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
 
 <!-- gallery:end -->
+
+[← all families](../../README.md)

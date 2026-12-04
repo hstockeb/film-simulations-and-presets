@@ -4,20 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Presets for Lightroom</title>
-<meta name="description" content="Landscape and modern looks for Lightroom — drag across one photograph to see every one. Free, CC BY 4.0, for RAW from any camera.">
+<meta name="description" content="Landscape, modern and personal looks for Lightroom — drag across one photograph to see every one. Free, CC BY 4.0, for RAW from any camera.">
+<link rel="canonical" href="https://hstockeb.github.io/film-simulations-and-presets/presets/">
+<meta name="theme-color" content="#12100e">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Film Simulations &amp; Presets">
+<meta property="og:url" content="https://hstockeb.github.io/film-simulations-and-presets/presets/">
 <meta property="og:title" content="Presets for Lightroom">
-<meta property="og:description" content="Landscape and modern looks for Lightroom — drag across one photograph to see every one. Free, CC BY 4.0, for RAW from any camera.">
+<meta property="og:description" content="Landscape, modern and personal looks for Lightroom — drag across one photograph to see every one. Free, CC BY 4.0, for RAW from any camera.">
 <meta property="og:image" content="https://hstockeb.github.io/film-simulations-and-presets/samples/social-preview-presets.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The same photograph split into slices, each developed with a different look — Presets for Lightroom">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Presets for Lightroom">
+<meta name="twitter:description" content="Landscape, modern and personal looks for Lightroom — drag across one photograph to see every one. Free, CC BY 4.0, for RAW from any camera.">
+<meta name="twitter:image" content="https://hstockeb.github.io/film-simulations-and-presets/samples/social-preview-presets.png">
+<meta name="twitter:image:alt" content="The same photograph split into slices, each developed with a different look — Presets for Lightroom">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link href="../app.css" rel="stylesheet">
 </head>
 <body data-kind="presets" data-root="../">
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div>
-    <h1><a href="../" style="text-decoration:none">Presets</a></h1>
+    <h1><a class="home" href="../">Presets</a></h1>
     <p id="summary"></p>
   </div>
   <div class="actions">
@@ -27,24 +41,27 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="stage" aria-label="Before and after">
-    <div class="compare" id="compare" tabindex="0" role="slider" aria-label="Drag to compare the original with the look"
-         aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-      <img id="before" alt="the unedited original">
-      <img id="after" class="after" alt="">
-      <div class="handle"></div>
-      <span class="tag left edge">Original</span>
-      <span class="tag right edge" id="tag-look"></span>
+    <div class="compare" id="compare" tabindex="0" role="slider"
+         aria-label="Divider between the original and the look" aria-describedby="hint"
+         aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original, 50% look">
+      <img id="before" alt="the unedited original" width="1200" height="800" decoding="async">
+      <img id="after" class="after" alt="" width="1200" height="800" decoding="async">
+      <div class="handle" aria-hidden="true"></div>
+      <span class="tag left edge" aria-hidden="true">Original</span>
+      <span class="tag right edge" id="tag-look" aria-hidden="true"></span>
     </div>
     <div class="caption">
-      <div>
+      <div aria-live="polite" aria-atomic="true">
         <div class="edge" id="cap-family"></div>
         <h2 id="cap-name"></h2>
       </div>
       <a class="btn" id="dl-one" download>Download preset (.xmp)</a>
     </div>
-    <p class="hint">Drag across the photo · <kbd>←</kbd> <kbd>→</kbd> move the divider · <kbd>↑</kbd> <kbd>↓</kbd> step through the looks</p>
+    <p class="hint" id="hint">Drag across the photo · <kbd>←</kbd> <kbd>→</kbd> move the divider · <kbd>↑</kbd> <kbd>↓</kbd> step through the looks</p>
+    <noscript><p class="nojs">The viewer needs JavaScript. Every look is also in the
+    <a href="https://github.com/hstockeb/film-simulations-and-presets">GitHub repository</a>.</p></noscript>
   </section>
 
   <aside id="list" aria-label="Looks"></aside>
@@ -52,7 +69,7 @@
 
 <footer>
   Every image is the same frame, developed at the same exposure — what changes is only the look.
-  Import into Lightroom Classic or CC: Presets → Import Presets, and pick the .zip or .xmp.
+  Import the .zip as it is — Lightroom Classic: Presets panel → + → Import Presets; Lightroom: File → Import Profiles &amp; Presets.
   Free to use, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 </footer>
 <script src="../app.js"></script>

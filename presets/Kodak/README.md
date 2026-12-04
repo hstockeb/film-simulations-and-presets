@@ -24,24 +24,24 @@ Expose first, then apply — like film, each has its own fixed contrast.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20CineStill_800T.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20CineStill_800T.jpg" width="100%"></a><br><b>CineStill 800T</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20CineStill_800T.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Kodachrome_64.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg" width="100%"></a><br><b>Kodachrome 64</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Kodachrome_64.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20ColorPlus_200.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20ColorPlus_200.jpg" width="100%"></a><br><b>Kodak ColorPlus 200</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20ColorPlus_200.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20CineStill_800T.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20CineStill_800T.jpg" width="100%" alt="CineStill 800T"></a><br><b>CineStill 800T</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20CineStill_800T.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20ColorPlus_200.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20ColorPlus_200.jpg" width="100%" alt="Kodak ColorPlus 200"></a><br><b>Kodak ColorPlus 200</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20ColorPlus_200.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Ektachrome_E100.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Ektachrome_E100.jpg" width="100%" alt="Kodak Ektachrome E100"></a><br><b>Kodak Ektachrome E100</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Ektachrome_E100.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Ektachrome_E100.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Ektachrome_E100.jpg" width="100%"></a><br><b>Kodak Ektachrome E100</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Ektachrome_E100.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Ektar_100.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Ektar_100.jpg" width="100%"></a><br><b>Kodak Ektar 100</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Ektar_100.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Gold_200.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Gold_200.jpg" width="100%"></a><br><b>Kodak Gold 200</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Gold_200.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Ektar_100.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Ektar_100.jpg" width="100%" alt="Kodak Ektar 100"></a><br><b>Kodak Ektar 100</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Ektar_100.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Gold_200.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Gold_200.jpg" width="100%" alt="Kodak Gold 200"></a><br><b>Kodak Gold 200</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Gold_200.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Kodachrome_64.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg" width="100%" alt="Kodak Kodachrome 64"></a><br><b>Kodak Kodachrome 64</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Kodachrome_64.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_160.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_160.jpg" width="100%"></a><br><b>Kodak Portra 160</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_160.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg" width="100%"></a><br><b>Kodak Portra 400</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_400.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_800.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_800.jpg" width="100%"></a><br><b>Kodak Portra 800</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_800.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_160.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_160.jpg" width="100%" alt="Kodak Portra 160"></a><br><b>Kodak Portra 160</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_160.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg" width="100%" alt="Kodak Portra 400"></a><br><b>Kodak Portra 400</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_400.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Portra_800.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Portra_800.jpg" width="100%" alt="Kodak Portra 800"></a><br><b>Kodak Portra 800</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Portra_800.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20UltraMax_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20UltraMax_400.jpg" width="100%"></a><br><b>Kodak UltraMax 400</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20UltraMax_400.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Vision3_250D.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Vision3_250D.jpg" width="100%"></a><br><b>Kodak Vision3 250D</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Vision3_250D.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Vision3_500T.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Vision3_500T.jpg" width="100%"></a><br><b>Kodak Vision3 500T</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Vision3_500T.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20UltraMax_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20UltraMax_400.jpg" width="100%" alt="Kodak UltraMax 400"></a><br><b>Kodak UltraMax 400</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20UltraMax_400.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Vision3_250D.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Vision3_250D.jpg" width="100%" alt="Kodak Vision3 250D"></a><br><b>Kodak Vision3 250D</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Vision3_250D.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Vision3_500T.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Vision3_500T.jpg" width="100%" alt="Kodak Vision3 500T"></a><br><b>Kodak Vision3 500T</b><br><sub><a href="../../presets/Kodak/Color/Kodak%20-%20Vision3_500T.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 </table>
 
@@ -49,8 +49,8 @@ Expose first, then apply — like film, each has its own fixed contrast.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20T-Max_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20T-Max_400.jpg" width="100%"></a><br><b>Kodak T-Max 400</b><br><sub><a href="../../presets/Kodak/Monochrome/Kodak%20-%20T-Max_400.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Tri-X_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Tri-X_400.jpg" width="100%"></a><br><b>Kodak Tri-X 400</b><br><sub><a href="../../presets/Kodak/Monochrome/Kodak%20-%20Tri-X_400.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20T-Max_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20T-Max_400.jpg" width="100%" alt="Kodak T-Max 400"></a><br><b>Kodak T-Max 400</b><br><sub><a href="../../presets/Kodak/Monochrome/Kodak%20-%20T-Max_400.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/kodak/Kodak%20-%20Tri-X_400.jpg"><img src="../../samples/thumbs/kodak/Kodak%20-%20Tri-X_400.jpg" width="100%" alt="Kodak Tri-X 400"></a><br><b>Kodak Tri-X 400</b><br><sub><a href="../../presets/Kodak/Monochrome/Kodak%20-%20Tri-X_400.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%"></td>
 </tr>
 </table>

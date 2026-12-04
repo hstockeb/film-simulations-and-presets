@@ -18,8 +18,8 @@
    crs:ShowInPresets="True"
    crs:ShowInQuickActions="False"
    crs:CameraModelRestriction=""
-   crs:Copyright=""
-   crs:ContactInfo=""
+   crs:Copyright="© 2026 Hernan Stockebrand, CC BY 4.0"
+   crs:ContactInfo="https://github.com/hstockeb/film-simulations-and-presets"
    crs:Version="18.5.1"
    crs:CompatibleVersion="268435456"
    crs:ProcessVersion="15.4"
@@ -80,6 +80,7 @@
    crs:PostCropVignetteFeather="50"
    crs:PostCropVignetteRoundness="0"
    crs:PostCropVignetteStyle="1"
+   crs:PostCropVignetteHighlightContrast="0"
    crs:HDREditMode="0"
    crs:CurveRefineSaturation="100"
    crs:ConvertToGrayscale="True"
@@ -94,6 +95,24 @@
      <rdf:li>255, 251</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Kodak - T-Max 400 (Hernan)</rdf:li>
@@ -113,7 +132,7 @@
     <rdf:Description
      crs:Name="Adobe Monochrome"
      crs:Amount="1"
-     crs:UUID="0E893953A28346ECBBB9E1F1D4E9C7B1"
+     crs:UUID="0CFE8F8AB5F63B2A73CE0B0077D20817"
      crs:SupportsAmount="false"
      crs:SupportsMonochrome="false"
      crs:SupportsOutputReferred="false"

@@ -27,6 +27,20 @@
      "preset": "presets/Fuji/Color/Fuji%20-%20400H.xmp"
     },
     {
+     "name": "Fuji Provia 100F",
+     "mono": false,
+     "image": "samples/fuji/Fuji%20-%20Provia_100F.jpg",
+     "thumb": "samples/thumbs/fuji/Fuji%20-%20Provia_100F.jpg",
+     "preset": "presets/Fuji/Color/Fuji%20-%20Provia_100F.xmp"
+    },
+    {
+     "name": "Fuji Velvia 50",
+     "mono": false,
+     "image": "samples/fuji/Fuji%20-%20Velvia_50.jpg",
+     "thumb": "samples/thumbs/fuji/Fuji%20-%20Velvia_50.jpg",
+     "preset": "presets/Fuji/Color/Fuji%20-%20Velvia_50.xmp"
+    },
+    {
      "name": "Fujifilm Acros",
      "mono": true,
      "image": "samples/fuji/Fujifilm%20-%20Acros.jpg",
@@ -39,13 +53,6 @@
      "image": "samples/fuji/Fujifilm%20-%20Astia.jpg",
      "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Astia.jpg",
      "preset": "presets/Fuji/Color/Fujifilm%20-%20Astia.xmp"
-    },
-    {
-     "name": "Fujifilm Bleach Bypass",
-     "mono": false,
-     "image": "samples/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
-     "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
-     "preset": "presets/Fuji/Color/Fujifilm%20-%20Bleach_Bypass.xmp"
     },
     {
      "name": "Fujifilm Classic Chrome",
@@ -62,7 +69,7 @@
      "preset": "presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Street.xmp"
     },
     {
-     "name": "Fujifilm Classic Neg",
+     "name": "Fujifilm Classic Negative",
      "mono": false,
      "image": "samples/fuji/Fujifilm%20-%20Classic_Neg.jpg",
      "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Neg.jpg",
@@ -74,6 +81,13 @@
      "image": "samples/fuji/Fujifilm%20-%20Eterna.jpg",
      "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Eterna.jpg",
      "preset": "presets/Fuji/Color/Fujifilm%20-%20Eterna.xmp"
+    },
+    {
+     "name": "Fujifilm Eterna Bleach Bypass",
+     "mono": false,
+     "image": "samples/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
+     "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
+     "preset": "presets/Fuji/Color/Fujifilm%20-%20Bleach_Bypass.xmp"
     },
     {
      "name": "Fujifilm Monochrome",
@@ -130,20 +144,6 @@
      "image": "samples/fuji/Fujifilm%20-%20Velvia.jpg",
      "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg",
      "preset": "presets/Fuji/Color/Fujifilm%20-%20Velvia.xmp"
-    },
-    {
-     "name": "Provia 100F",
-     "mono": false,
-     "image": "samples/fuji/Fuji%20-%20Provia_100F.jpg",
-     "thumb": "samples/thumbs/fuji/Fuji%20-%20Provia_100F.jpg",
-     "preset": "presets/Fuji/Color/Fuji%20-%20Provia_100F.xmp"
-    },
-    {
-     "name": "Velvia 50",
-     "mono": false,
-     "image": "samples/fuji/Fuji%20-%20Velvia_50.jpg",
-     "thumb": "samples/thumbs/fuji/Fuji%20-%20Velvia_50.jpg",
-     "preset": "presets/Fuji/Color/Fuji%20-%20Velvia_50.xmp"
     }
    ]
   },
@@ -176,13 +176,6 @@
      "preset": "presets/Kodak/Color/Kodak%20-%20CineStill_800T.xmp"
     },
     {
-     "name": "Kodachrome 64",
-     "mono": false,
-     "image": "samples/kodak/Kodak%20-%20Kodachrome_64.jpg",
-     "thumb": "samples/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg",
-     "preset": "presets/Kodak/Color/Kodak%20-%20Kodachrome_64.xmp"
-    },
-    {
      "name": "Kodak ColorPlus 200",
      "mono": false,
      "image": "samples/kodak/Kodak%20-%20ColorPlus_200.jpg",
@@ -209,6 +202,13 @@
      "image": "samples/kodak/Kodak%20-%20Gold_200.jpg",
      "thumb": "samples/thumbs/kodak/Kodak%20-%20Gold_200.jpg",
      "preset": "presets/Kodak/Color/Kodak%20-%20Gold_200.xmp"
+    },
+    {
+     "name": "Kodak Kodachrome 64",
+     "mono": false,
+     "image": "samples/kodak/Kodak%20-%20Kodachrome_64.jpg",
+     "thumb": "samples/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg",
+     "preset": "presets/Kodak/Color/Kodak%20-%20Kodachrome_64.xmp"
     },
     {
      "name": "Kodak Portra 160",

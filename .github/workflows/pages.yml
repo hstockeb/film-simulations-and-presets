@@ -1,41 +1,49 @@
 # Publish the before/after site to GitHub Pages.
 #
-# The site is site/index.html + site/looks.json; the renders and the presets it
-# links to are copied in beside it, so every path in looks.json resolves.
+# The site is site/ (index.html, the two section pages, app.js/css, looks.json);
+# the renders and the presets it links to are copied in beside it, so every
+# path in looks.json resolves.
 name: Pages
 
 on:
   push:
     branches: [main]
-    paths: [site/**, samples/**, presets/**, .github/workflows/pages.yml]
+    paths: [site/**, samples/**, presets/**, scripts/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+# Least privilege: nothing by default, the deploy job asks for what it needs.
+permissions: {}
 
+# One deployment at a time; let a running one finish rather than cut it off.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read     # checkout
+      pages: write       # deploy to Pages
+      id-token: write    # verify the deployment's origin
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Validate presets
+        run: bash scripts/check.sh --strict
       - name: Assemble
         run: |
           mkdir _site
           cp -R site/. _site/
           cp -R samples presets _site/
-          touch _site/.nojekyll
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
