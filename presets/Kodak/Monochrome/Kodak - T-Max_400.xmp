@@ -72,7 +72,7 @@
    crs:GreenSaturation="0"
    crs:BlueHue="0"
    crs:BlueSaturation="0"
-   crs:GrainAmount="3"
+   crs:GrainAmount="9"
    crs:GrainSize="16"
    crs:GrainFrequency="50"
    crs:PostCropVignetteAmount="-4"

@@ -14,7 +14,7 @@ Checks, per file (presets/Personal/ is exempt where marked *):
     ShortName *
   - a UUID of 32 upper-case hex digits, unique across the set (never changed
     once shipped: Lightroom matches presets by it on re-import)
-  - WhiteBalance "As Shot" with no WB offset (Vicuna_2026 exempt: Custom WB)
+  - WhiteBalance "As Shot" with no WB offset (Vicuna_2026, Pehoe_2025 exempt: Custom WB)
   - Auto Tone written explicitly *; simulations and "(no auto)" presets set it
     to False, and the "(no auto)" tag agrees between file name and ShortName
   - SupportsColor / SupportsMonochrome agree with ConvertToGrayscale *
@@ -70,7 +70,7 @@ SIMULATIONS = {"Fuji", "Ilford", "Kodak", "Leica"}
 TONE_DIRS = {"Color": False, "Monochrome": True}  # -> ConvertToGrayscale
 
 PERSONAL = "Personal"
-CUSTOM_WB_OK = {"Vicuna_2026.xmp"}  # Custom WB by design
+CUSTOM_WB_OK = {"Vicuna_2026.xmp", "Pehoe_2025.xmp"}  # Custom WB by design
 
 # Adobe's own profile UUIDs, from Settings/Adobe/Profiles/Adobe Raw/*.xmp inside
 # Lightroom. A stubbed <crs:Look> is resolved by this UUID, so a wrong one can

@@ -31,22 +31,27 @@ Expose first, then apply — like film, each has its own fixed contrast.
 <tr>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Astia.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Astia.jpg" width="100%" alt="Fujifilm Astia"></a><br><b>Fujifilm Astia</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Astia.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Classic_Chrome.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome.jpg" width="100%" alt="Fujifilm Classic Chrome"></a><br><b>Fujifilm Classic Chrome</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg" width="100%" alt="Fujifilm Classic Chrome Street"></a><br><b>Fujifilm Classic Chrome Street</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Street.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg" width="100%" alt="Fujifilm Classic Chrome Soft"></a><br><b>Fujifilm Classic Chrome Soft</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Soft.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg" width="100%" alt="Fujifilm Classic Chrome Street"></a><br><b>Fujifilm Classic Chrome Street</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Street.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Classic_Neg.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Classic_Neg.jpg" width="100%" alt="Fujifilm Classic Negative"></a><br><b>Fujifilm Classic Negative</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Classic_Neg.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Eterna.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Eterna.jpg" width="100%" alt="Fujifilm Eterna"></a><br><b>Fujifilm Eterna</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Eterna.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Bleach_Bypass.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg" width="100%" alt="Fujifilm Eterna Bleach Bypass"></a><br><b>Fujifilm Eterna Bleach Bypass</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Bleach_Bypass.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Bleach_Bypass.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg" width="100%" alt="Fujifilm Eterna Bleach Bypass"></a><br><b>Fujifilm Eterna Bleach Bypass</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Bleach_Bypass.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg" width="100%" alt="Fujifilm Nostalgic Neg"></a><br><b>Fujifilm Nostalgic Neg</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Nostalgic_Neg.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg" width="100%" alt="Fujifilm PRO Neg Hi"></a><br><b>Fujifilm PRO Neg Hi</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20PRO_Neg_Hi.xmp">preset&nbsp;.xmp</a></sub></td>
-<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg" width="100%" alt="Fujifilm PRO Neg Std"></a><br><b>Fujifilm PRO Neg Std</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20PRO_Neg_Std.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg" width="100%" alt="Fujifilm PRO Neg Std"></a><br><b>Fujifilm PRO Neg Std</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20PRO_Neg_Std.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Provia.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Provia.jpg" width="100%" alt="Fujifilm Provia"></a><br><b>Fujifilm Provia</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Provia.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Reala_Ace.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Reala_Ace.jpg" width="100%" alt="Fujifilm Reala Ace"></a><br><b>Fujifilm Reala Ace</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Reala_Ace.xmp">preset&nbsp;.xmp</a></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="../../samples/fuji/Fujifilm%20-%20Velvia.jpg"><img src="../../samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg" width="100%" alt="Fujifilm Velvia"></a><br><b>Fujifilm Velvia</b><br><sub><a href="../../presets/Fuji/Color/Fujifilm%20-%20Velvia.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

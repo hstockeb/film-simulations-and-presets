@@ -46,7 +46,7 @@
    crs:HueAdjustmentRed="4"
    crs:HueAdjustmentOrange="6"
    crs:HueAdjustmentYellow="-14"
-   crs:HueAdjustmentGreen="24"
+   crs:HueAdjustmentGreen="-24"
    crs:HueAdjustmentAqua="-8"
    crs:HueAdjustmentBlue="-10"
    crs:HueAdjustmentPurple="0"
