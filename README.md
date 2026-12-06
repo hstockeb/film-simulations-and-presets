@@ -11,9 +11,9 @@ from any camera.
 
 <p align="center">
 <b>Try them on one photo:</b>
-<a href="https://hstockeb.github.io/film-simulations-and-presets/simulations/"><b>▶&nbsp;Film&nbsp;simulations</b></a>
+<a href="https://www.hernanstockebrand.com/presets#simulations"><b>▶&nbsp;Film&nbsp;simulations</b></a>
 &nbsp;·&nbsp;
-<a href="https://hstockeb.github.io/film-simulations-and-presets/presets/"><b>▶&nbsp;Presets</b></a>
+<a href="https://www.hernanstockebrand.com/presets#presets"><b>▶&nbsp;Presets</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/hstockeb/film-simulations-and-presets/releases/latest"><b>⬇&nbsp;Download (.zip)</b></a>
 </p>

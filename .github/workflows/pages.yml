@@ -36,11 +36,27 @@ jobs:
           persist-credentials: false
       - name: Validate presets
         run: bash scripts/check.sh --strict
-      - name: Assemble
+      # The viewer moved to https://www.hernanstockebrand.com/presets (fed by
+      # scripts/export_web.py). These pages only send old links there, with the
+      # look in the #hash kept.
+      - name: Assemble redirects
         run: |
-          mkdir _site
-          cp -R site/. _site/
-          cp -R samples presets _site/
+          page() {  # page <dir> <default hash>
+            mkdir -p "_site/$1"
+            cat > "_site/$1/index.html" <<HTML
+          <!DOCTYPE html>
+          <html lang="en"><head><meta charset="utf-8">
+          <title>Moved: Lightroom film simulations and presets</title>
+          <link rel="canonical" href="https://www.hernanstockebrand.com/presets">
+          <meta http-equiv="refresh" content="0; url=https://www.hernanstockebrand.com/presets$2">
+          <script>location.replace("https://www.hernanstockebrand.com/presets" + (location.hash || "$2"));</script>
+          </head><body><p>The viewer moved to
+          <a href="https://www.hernanstockebrand.com/presets$2">hernanstockebrand.com/presets</a>.</p></body></html>
+          HTML
+          }
+          page . ""
+          page simulations "#simulations"
+          page presets "#presets"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
