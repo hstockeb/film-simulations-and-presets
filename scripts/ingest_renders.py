@@ -48,7 +48,15 @@ def main() -> int:
         epilog="Renders must be named after their preset (export with "
                '"original filename" from a make_render_set.py folder).')
     ap.add_argument("src_dir", help="folder of exported JPEG renders")
-    src_dir = os.path.abspath(ap.parse_args().src_dir)
+    ap.add_argument("--frame", default="",
+                    help="file under samples/<FRAME>/ instead of samples/ "
+                         "(a second sample photo, e.g. --frame pehoe)")
+    ap.add_argument("--suffix", default="",
+                    help='take only JPEGs whose name ends in this suffix and '
+                         'strip it (e.g. --suffix " pehoe")')
+    args = ap.parse_args()
+    src_dir = os.path.abspath(args.src_dir)
+    root = os.path.join("samples", args.frame) if args.frame else "samples"
     if not os.path.isdir(src_dir):
         sys.exit(f"no such folder: {src_dir}")
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -61,23 +69,25 @@ def main() -> int:
             if n.endswith(".xmp"):
                 where[os.path.splitext(n)[0]] = FAMILY.get(top, top.lower())
 
-    renders = sorted(n for n in os.listdir(src_dir) if n.lower().endswith(".jpg"))
+    renders = sorted(n for n in os.listdir(src_dir) if n.lower().endswith(".jpg")
+                     and os.path.splitext(n)[0].endswith(args.suffix))
     if not renders:
         sys.exit(f"no JPEGs in {src_dir}")
 
     done, orphans = 0, []
     for name in renders:
         stem = os.path.splitext(name)[0]
+        stem = stem[: len(stem) - len(args.suffix)] if args.suffix else stem
         family = where.get(stem)
         if family is None:
             orphans.append(stem)
             continue
         src = os.path.join(src_dir, name)
-        resize(src, os.path.join("samples", family, stem + ".jpg"), FULL)
-        resize(src, os.path.join("samples", "thumbs", family, stem + ".jpg"), THUMB)
+        resize(src, os.path.join(root, family, stem + ".jpg"), FULL)
+        resize(src, os.path.join(root, "thumbs", family, stem + ".jpg"), THUMB)
         done += 1
 
-    print(f"{GREEN}OK{OFF}  {done} renders filed into samples/ (+ thumbs)")
+    print(f"{GREEN}OK{OFF}  {done} renders filed into {root}/ (+ thumbs)")
     missing = sorted(set(where) - {os.path.splitext(n)[0] for n in renders})
     if missing:
         print(f"{DIM}{len(missing)} presets have no render yet:{OFF}")

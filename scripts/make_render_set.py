@@ -24,7 +24,7 @@ Adobe Monochrome). Losing that block would silently change every render.
 
 Exposure: 76 of the 79 presets carry no crs:Exposure2012 at all — they rely on
 Lightroom to supply it, via Auto Tone for most. A sidecar is read literally, so
-without --exposure the renders land at 0.00, about a stop under the existing
+without --exposure the renders land at 0.00, well under the existing
 samples/ renders. The default bakes a constant so the set stays comparable;
 pass --exposure none to leave it out.
 """
@@ -274,9 +274,10 @@ def main() -> int:
         description="One RAW copy + XMP sidecar per preset, for batch export.")
     ap.add_argument("raw", help="the source RAW file")
     ap.add_argument("outdir", help="where to build the set (keep it off the repo)")
-    ap.add_argument("--exposure", default="1.00",
+    ap.add_argument("--exposure", default="1.70",
                     help='baked crs:Exposure2012, or "none" to omit '
-                         "(default: 1.00, matching the existing samples/)")
+                         "(default: 1.70: the sample frame was shot at -0.7 EV, "
+                         "and +1.00 left renders ~0.7 EV under the flat export)")
     ap.add_argument("--only", default="",
                     help="only presets whose path contains this substring")
     ap.add_argument("--skip", default=None,
