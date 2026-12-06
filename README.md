@@ -22,13 +22,13 @@ from any camera.
 
 <!-- gallery:start -->
 
-### Film & camera simulations · 50
+### Film & camera simulations · 51
 
 Emulations of real film stocks and of camera makers' built-in looks.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="samples/fuji/Fujifilm%20-%20Velvia.jpg"><img src="samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg" width="100%" alt="Fuji family sample"></a><br><b>Fuji</b><br><sub>camera film simulations + the film stocks they were named after<br><a href="presets/Fuji/README.md"><b>18 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/fuji/Fujifilm%20-%20Velvia.jpg"><img src="samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg" width="100%" alt="Fuji family sample"></a><br><b>Fuji</b><br><sub>camera film simulations + the film stocks they were named after<br><a href="presets/Fuji/README.md"><b>19 presets →</b></a></sub></td>
 <td width="33%" align="center"><a href="samples/ilford/Ilford%20-%20HP5_Plus.jpg"><img src="samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg" width="100%" alt="Ilford family sample"></a><br><b>Ilford</b><br><sub>British black & white stocks<br><a href="presets/Ilford/README.md"><b>1 preset →</b></a></sub></td>
 <td width="33%" align="center"><a href="samples/kodak/Kodak%20-%20Portra_400.jpg"><img src="samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg" width="100%" alt="Kodak family sample"></a><br><b>Kodak</b><br><sub>negative, slide and cine emulsions<br><a href="presets/Kodak/README.md"><b>14 presets →</b></a></sub></td>
 </tr>
@@ -39,15 +39,15 @@ Emulations of real film stocks and of camera makers' built-in looks.
 </tr>
 </table>
 
-### Presets · 29
+### Presets · 33
 
 Looks of their own — not modelled on any film or camera.
 
 <table>
 <tr>
 <td width="33%" align="center"><a href="samples/landscape/Landscape%20-%20Storm_Sky.jpg"><img src="samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg" width="100%" alt="Landscape family sample"></a><br><b>Landscape</b><br><sub>land-first colour — green as a subject, not a distraction<br><a href="presets/Landscape/README.md"><b>16 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/modern/Modern%20-%20Golden_Hour_Family.jpg"><img src="samples/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg" width="100%" alt="Modern Trends family sample"></a><br><b>Modern Trends</b><br><sub>current editorial and social looks<br><a href="presets/Modern%20Trends/README.md"><b>11 presets →</b></a></sub></td>
-<td width="33%" align="center"><a href="samples/personal/Vicuna_2026.jpg"><img src="samples/thumbs/personal/Vicuna_2026.jpg" width="100%" alt="Personal family sample"></a><br><b>Personal</b><br><sub>hand-built from single trips — not camera-agnostic<br><a href="presets/Personal/README.md"><b>2 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/modern/Modern%20-%20Golden_Hour_Family.jpg"><img src="samples/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg" width="100%" alt="Modern Trends family sample"></a><br><b>Modern Trends</b><br><sub>current editorial and social looks<br><a href="presets/Modern%20Trends/README.md"><b>14 presets →</b></a></sub></td>
+<td width="33%" align="center"><a href="samples/personal/Vicuna_2026.jpg"><img src="samples/thumbs/personal/Vicuna_2026.jpg" width="100%" alt="Personal family sample"></a><br><b>Personal</b><br><sub>hand-built from single trips — not camera-agnostic<br><a href="presets/Personal/README.md"><b>3 presets →</b></a></sub></td>
 </tr>
 </table>
 

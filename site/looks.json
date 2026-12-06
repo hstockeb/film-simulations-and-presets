@@ -1,7 +1,7 @@
 {
  "original": "samples/DSC04687_original.jpg",
- "count": 79,
- "summary": "50 film & camera simulations · 29 presets",
+ "count": 84,
+ "summary": "51 film & camera simulations · 33 presets",
  "kinds": [
   {
    "id": "sims",
@@ -60,6 +60,13 @@
      "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome.jpg",
      "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome.jpg",
      "preset": "presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome.xmp"
+    },
+    {
+     "name": "Fujifilm Classic Chrome Soft",
+     "mono": false,
+     "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
+     "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
+     "preset": "presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Soft.xmp"
     },
     {
      "name": "Fujifilm Classic Chrome Street",
@@ -529,6 +536,13 @@
      "preset": "presets/Modern%20Trends/Color/Modern%20-%20Clean_Bright_Commercial.xmp"
     },
     {
+     "name": "Espresso (no auto)",
+     "mono": false,
+     "image": "samples/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg",
+     "thumb": "samples/thumbs/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg",
+     "preset": "presets/Modern%20Trends/Color/Modern%20-%20Espresso%20%28no%20auto%29.xmp"
+    },
+    {
      "name": "Fall Editorial",
      "mono": false,
      "image": "samples/modern/Modern%20-%20Fall_Editorial.jpg",
@@ -550,11 +564,25 @@
      "preset": "presets/Modern%20Trends/Color/Modern%20-%20Light_and_Airy%20%28no%20auto%29.xmp"
     },
     {
+     "name": "Mocha (no auto)",
+     "mono": false,
+     "image": "samples/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg",
+     "thumb": "samples/thumbs/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg",
+     "preset": "presets/Modern%20Trends/Color/Modern%20-%20Mocha%20%28no%20auto%29.xmp"
+    },
+    {
      "name": "Moody Dark & Matte (no auto)",
      "mono": false,
      "image": "samples/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg",
      "thumb": "samples/thumbs/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg",
      "preset": "presets/Modern%20Trends/Color/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.xmp"
+    },
+    {
+     "name": "Olive & Clay (no auto)",
+     "mono": false,
+     "image": "samples/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg",
+     "thumb": "samples/thumbs/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg",
+     "preset": "presets/Modern%20Trends/Color/Modern%20-%20Olive_Clay%20%28no%20auto%29.xmp"
     },
     {
      "name": "Palm Springs",
@@ -606,6 +634,13 @@
    "slug": "personal",
    "kind": "presets",
    "looks": [
+    {
+     "name": "Pehoe_2025",
+     "mono": false,
+     "image": "samples/personal/Pehoe_2025.jpg",
+     "thumb": "samples/thumbs/personal/Pehoe_2025.jpg",
+     "preset": "presets/Personal/Pehoe_2025.xmp"
+    },
     {
      "name": "Pucon_2025",
      "mono": false,
