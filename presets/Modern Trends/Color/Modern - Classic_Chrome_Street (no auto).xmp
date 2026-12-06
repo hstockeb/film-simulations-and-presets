@@ -132,17 +132,17 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fujifilm - Classic Chrome Street (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">Modern - Classic Chrome Street (Hernan)</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fujifilm Classic Chrome Street</rdf:li>
+     <rdf:li xml:lang="x-default">Classic Chrome Street (no auto)</rdf:li>
     </rdf:Alt>
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fuji - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">Modern Trends - Hernan</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

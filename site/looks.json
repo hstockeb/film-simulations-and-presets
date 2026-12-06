@@ -5,15 +5,10 @@
    "id": "lake",
    "name": "Lake",
    "original": "samples/DSC04687_original.jpg"
-  },
-  {
-   "id": "pehoe",
-   "name": "Pehoé",
-   "original": "samples/pehoe/DSC09289_original.jpg"
   }
  ],
- "count": 84,
- "summary": "51 film & camera simulations · 33 presets",
+ "count": 83,
+ "summary": "49 film & camera simulations · 34 presets",
  "kinds": [
   {
    "id": "sims",
@@ -41,10 +36,6 @@
       "lake": {
        "image": "samples/fuji/Fuji%20-%20400H.jpg",
        "thumb": "samples/thumbs/fuji/Fuji%20-%20400H.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fuji%20-%20400H.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fuji%20-%20400H.jpg"
       }
      }
     },
@@ -58,10 +49,6 @@
       "lake": {
        "image": "samples/fuji/Fuji%20-%20Provia_100F.jpg",
        "thumb": "samples/thumbs/fuji/Fuji%20-%20Provia_100F.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fuji%20-%20Provia_100F.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fuji%20-%20Provia_100F.jpg"
       }
      }
     },
@@ -75,10 +62,6 @@
       "lake": {
        "image": "samples/fuji/Fuji%20-%20Velvia_50.jpg",
        "thumb": "samples/thumbs/fuji/Fuji%20-%20Velvia_50.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fuji%20-%20Velvia_50.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fuji%20-%20Velvia_50.jpg"
       }
      }
     },
@@ -92,10 +75,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Acros.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Acros.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Acros.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Acros.jpg"
       }
      }
     },
@@ -109,10 +88,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Astia.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Astia.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Astia.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Astia.jpg"
       }
      }
     },
@@ -126,44 +101,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Classic_Chrome.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Classic_Chrome.jpg"
-      }
-     }
-    },
-    {
-     "name": "Fujifilm Classic Chrome Soft",
-     "mono": false,
-     "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
-     "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
-     "preset": "presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Soft.xmp",
-     "frames": {
-      "lake": {
-       "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
-       "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Soft.jpg"
-      }
-     }
-    },
-    {
-     "name": "Fujifilm Classic Chrome Street",
-     "mono": false,
-     "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg",
-     "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg",
-     "preset": "presets/Fuji/Color/Fujifilm%20-%20Classic_Chrome_Street.xmp",
-     "frames": {
-      "lake": {
-       "image": "samples/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg",
-       "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Classic_Chrome_Street.jpg"
       }
      }
     },
@@ -177,10 +114,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Classic_Neg.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Classic_Neg.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Classic_Neg.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Classic_Neg.jpg"
       }
      }
     },
@@ -194,10 +127,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Eterna.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Eterna.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Eterna.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Eterna.jpg"
       }
      }
     },
@@ -211,10 +140,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Bleach_Bypass.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Bleach_Bypass.jpg"
       }
      }
     },
@@ -228,10 +153,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Monochrome.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Monochrome.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Monochrome.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Monochrome.jpg"
       }
      }
     },
@@ -245,10 +166,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Nostalgic_Neg.jpg"
       }
      }
     },
@@ -262,10 +179,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Hi.jpg"
       }
      }
     },
@@ -279,10 +192,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20PRO_Neg_Std.jpg"
       }
      }
     },
@@ -296,10 +205,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Provia.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Provia.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Provia.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Provia.jpg"
       }
      }
     },
@@ -313,10 +218,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Reala_Ace.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Reala_Ace.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Reala_Ace.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Reala_Ace.jpg"
       }
      }
     },
@@ -330,10 +231,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Sepia.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Sepia.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Sepia.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Sepia.jpg"
       }
      }
     },
@@ -347,10 +244,6 @@
       "lake": {
        "image": "samples/fuji/Fujifilm%20-%20Velvia.jpg",
        "thumb": "samples/thumbs/fuji/Fujifilm%20-%20Velvia.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/fuji/Fujifilm%20-%20Velvia.jpg",
-       "thumb": "samples/pehoe/thumbs/fuji/Fujifilm%20-%20Velvia.jpg"
       }
      }
     }
@@ -372,10 +265,6 @@
       "lake": {
        "image": "samples/ilford/Ilford%20-%20HP5_Plus.jpg",
        "thumb": "samples/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/ilford/Ilford%20-%20HP5_Plus.jpg",
-       "thumb": "samples/pehoe/thumbs/ilford/Ilford%20-%20HP5_Plus.jpg"
       }
      }
     }
@@ -397,10 +286,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20CineStill_800T.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20CineStill_800T.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20CineStill_800T.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20CineStill_800T.jpg"
       }
      }
     },
@@ -414,10 +299,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20ColorPlus_200.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20ColorPlus_200.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20ColorPlus_200.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20ColorPlus_200.jpg"
       }
      }
     },
@@ -431,10 +312,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Ektachrome_E100.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Ektachrome_E100.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Ektachrome_E100.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Ektachrome_E100.jpg"
       }
      }
     },
@@ -448,10 +325,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Ektar_100.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Ektar_100.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Ektar_100.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Ektar_100.jpg"
       }
      }
     },
@@ -465,10 +338,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Gold_200.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Gold_200.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Gold_200.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Gold_200.jpg"
       }
      }
     },
@@ -482,10 +351,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Kodachrome_64.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Kodachrome_64.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Kodachrome_64.jpg"
       }
      }
     },
@@ -499,10 +364,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Portra_160.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Portra_160.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Portra_160.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Portra_160.jpg"
       }
      }
     },
@@ -516,10 +377,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Portra_400.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Portra_400.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Portra_400.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Portra_400.jpg"
       }
      }
     },
@@ -533,10 +390,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Portra_800.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Portra_800.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Portra_800.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Portra_800.jpg"
       }
      }
     },
@@ -550,10 +403,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20T-Max_400.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20T-Max_400.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20T-Max_400.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20T-Max_400.jpg"
       }
      }
     },
@@ -567,10 +416,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Tri-X_400.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Tri-X_400.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Tri-X_400.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Tri-X_400.jpg"
       }
      }
     },
@@ -584,10 +429,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20UltraMax_400.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20UltraMax_400.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20UltraMax_400.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20UltraMax_400.jpg"
       }
      }
     },
@@ -601,10 +442,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Vision3_250D.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Vision3_250D.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Vision3_250D.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Vision3_250D.jpg"
       }
      }
     },
@@ -618,10 +455,6 @@
       "lake": {
        "image": "samples/kodak/Kodak%20-%20Vision3_500T.jpg",
        "thumb": "samples/thumbs/kodak/Kodak%20-%20Vision3_500T.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/kodak/Kodak%20-%20Vision3_500T.jpg",
-       "thumb": "samples/pehoe/thumbs/kodak/Kodak%20-%20Vision3_500T.jpg"
       }
      }
     }
@@ -643,10 +476,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Alpenglow.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Alpenglow.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Alpenglow.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Alpenglow.jpg"
       }
      }
     },
@@ -660,10 +489,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Andean_Autumn.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Andean_Autumn.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Andean_Autumn.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Andean_Autumn.jpg"
       }
      }
     },
@@ -677,10 +502,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Andes_High_Country.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Andes_High_Country.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Andes_High_Country.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Andes_High_Country.jpg"
       }
      }
     },
@@ -694,10 +515,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Coast_Long_Exposure%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Coast_Long_Exposure%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Coast_Long_Exposure%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Coast_Long_Exposure%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -711,10 +528,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Coastal_Fog%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Coastal_Fog%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Coastal_Fog%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Coastal_Fog%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -728,27 +541,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Death_Valley.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Death_Valley.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Death_Valley.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Death_Valley.jpg"
-      }
-     }
-    },
-    {
-     "name": "Golden Hills",
-     "mono": false,
-     "image": "samples/landscape/Landscape%20-%20Golden_Hills.jpg",
-     "thumb": "samples/thumbs/landscape/Landscape%20-%20Golden_Hills.jpg",
-     "preset": "presets/Landscape/Color/Landscape%20-%20Golden_Hills.xmp",
-     "frames": {
-      "lake": {
-       "image": "samples/landscape/Landscape%20-%20Golden_Hills.jpg",
-       "thumb": "samples/thumbs/landscape/Landscape%20-%20Golden_Hills.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Golden_Hills.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Golden_Hills.jpg"
       }
      }
     },
@@ -762,10 +554,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg"
       }
      }
     },
@@ -779,10 +567,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20High_Desert.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20High_Desert.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20High_Desert.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20High_Desert.jpg"
       }
      }
     },
@@ -796,10 +580,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Orange_Filter.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Orange_Filter.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Orange_Filter.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Orange_Filter.jpg"
       }
      }
     },
@@ -813,10 +593,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Red_Filter.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Red_Filter.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Red_Filter.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Red_Filter.jpg"
       }
      }
     },
@@ -830,10 +606,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Sedona_Red_Rock.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Sedona_Red_Rock.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Sedona_Red_Rock.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Sedona_Red_Rock.jpg"
       }
      }
     },
@@ -847,10 +619,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Slot_Canyon.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Slot_Canyon.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Slot_Canyon.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Slot_Canyon.jpg"
       }
      }
     },
@@ -864,10 +632,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Sonoran_Desert.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Sonoran_Desert.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Sonoran_Desert.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Sonoran_Desert.jpg"
       }
      }
     },
@@ -881,10 +645,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Storm_Sky.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Storm_Sky.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg"
       }
      }
     },
@@ -898,10 +658,6 @@
       "lake": {
        "image": "samples/landscape/Landscape%20-%20Valdivian_Rainforest.jpg",
        "thumb": "samples/thumbs/landscape/Landscape%20-%20Valdivian_Rainforest.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/landscape/Landscape%20-%20Valdivian_Rainforest.jpg",
-       "thumb": "samples/pehoe/thumbs/landscape/Landscape%20-%20Valdivian_Rainforest.jpg"
       }
      }
     }
@@ -923,10 +679,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Bleach.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Bleach.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Bleach.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Bleach.jpg"
       }
      }
     },
@@ -940,10 +692,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Blue.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Blue.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Blue.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Blue.jpg"
       }
      }
     },
@@ -957,10 +705,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Brass.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Brass.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Brass.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Brass.jpg"
       }
      }
     },
@@ -974,10 +718,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Chrome.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Chrome.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Chrome.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Chrome.jpg"
       }
      }
     },
@@ -991,10 +731,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Classic.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Classic.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Classic.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Classic.jpg"
       }
      }
     },
@@ -1008,10 +744,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Contemporary.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Contemporary.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Contemporary.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Contemporary.jpg"
       }
      }
     },
@@ -1025,10 +757,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Eternal.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Eternal.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Eternal.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Eternal.jpg"
       }
      }
     },
@@ -1042,10 +770,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Greg%20Williams.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Greg%20Williams.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Greg%20Williams.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Greg%20Williams.jpg"
       }
      }
     },
@@ -1059,10 +783,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Monochrom%20High%20Contrast.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Monochrom%20High%20Contrast.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Monochrom%20High%20Contrast.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Monochrom%20High%20Contrast.jpg"
       }
      }
     },
@@ -1076,10 +796,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Monochrom%20Natural.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Monochrom%20Natural.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Monochrom%20Natural.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Monochrom%20Natural.jpg"
       }
      }
     },
@@ -1093,10 +809,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Natural.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Natural.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Natural.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Natural.jpg"
       }
      }
     },
@@ -1110,10 +822,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Selenium.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Selenium.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Selenium.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Selenium.jpg"
       }
      }
     },
@@ -1127,10 +835,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Sepia.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Sepia.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Sepia.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Sepia.jpg"
       }
      }
     },
@@ -1144,10 +848,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Silver.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Silver.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Silver.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Silver.jpg"
       }
      }
     },
@@ -1161,10 +861,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Standard.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Standard.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Standard.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Standard.jpg"
       }
      }
     },
@@ -1178,10 +874,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Teal.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Teal.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Teal.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Teal.jpg"
       }
      }
     },
@@ -1195,10 +887,6 @@
       "lake": {
        "image": "samples/leica/Leica-style%20-%20Vivid.jpg",
        "thumb": "samples/thumbs/leica/Leica-style%20-%20Vivid.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/leica/Leica-style%20-%20Vivid.jpg",
-       "thumb": "samples/pehoe/thumbs/leica/Leica-style%20-%20Vivid.jpg"
       }
      }
     }
@@ -1211,6 +899,32 @@
    "kind": "presets",
    "looks": [
     {
+     "name": "Classic Chrome Soft (no auto)",
+     "mono": false,
+     "image": "samples/modern/Modern%20-%20Classic_Chrome_Soft%20%28no%20auto%29.jpg",
+     "thumb": "samples/thumbs/modern/Modern%20-%20Classic_Chrome_Soft%20%28no%20auto%29.jpg",
+     "preset": "presets/Modern%20Trends/Color/Modern%20-%20Classic_Chrome_Soft%20%28no%20auto%29.xmp",
+     "frames": {
+      "lake": {
+       "image": "samples/modern/Modern%20-%20Classic_Chrome_Soft%20%28no%20auto%29.jpg",
+       "thumb": "samples/thumbs/modern/Modern%20-%20Classic_Chrome_Soft%20%28no%20auto%29.jpg"
+      }
+     }
+    },
+    {
+     "name": "Classic Chrome Street (no auto)",
+     "mono": false,
+     "image": "samples/modern/Modern%20-%20Classic_Chrome_Street%20%28no%20auto%29.jpg",
+     "thumb": "samples/thumbs/modern/Modern%20-%20Classic_Chrome_Street%20%28no%20auto%29.jpg",
+     "preset": "presets/Modern%20Trends/Color/Modern%20-%20Classic_Chrome_Street%20%28no%20auto%29.xmp",
+     "frames": {
+      "lake": {
+       "image": "samples/modern/Modern%20-%20Classic_Chrome_Street%20%28no%20auto%29.jpg",
+       "thumb": "samples/thumbs/modern/Modern%20-%20Classic_Chrome_Street%20%28no%20auto%29.jpg"
+      }
+     }
+    },
+    {
      "name": "Clean & Bright Commercial",
      "mono": false,
      "image": "samples/modern/Modern%20-%20Clean_Bright_Commercial.jpg",
@@ -1220,10 +934,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Clean_Bright_Commercial.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Clean_Bright_Commercial.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Clean_Bright_Commercial.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Clean_Bright_Commercial.jpg"
       }
      }
     },
@@ -1237,10 +947,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Espresso%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1254,10 +960,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Fall_Editorial.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Fall_Editorial.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Fall_Editorial.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Fall_Editorial.jpg"
       }
      }
     },
@@ -1271,10 +973,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Golden_Hour_Family.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Golden_Hour_Family.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Golden_Hour_Family.jpg"
       }
      }
     },
@@ -1288,10 +986,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Light_and_Airy%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Light_and_Airy%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Light_and_Airy%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Light_and_Airy%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1305,10 +999,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Mocha%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1322,10 +1012,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Moody_Dark_Matte%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1339,10 +1025,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Olive_Clay%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1356,10 +1038,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Palm_Springs.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Palm_Springs.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Palm_Springs.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Palm_Springs.jpg"
       }
      }
     },
@@ -1373,10 +1051,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Pastel_Beach_Summer.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Pastel_Beach_Summer.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Pastel_Beach_Summer.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Pastel_Beach_Summer.jpg"
       }
      }
     },
@@ -1390,10 +1064,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Snow_Winter.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Snow_Winter.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Snow_Winter.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Snow_Winter.jpg"
       }
      }
     },
@@ -1407,10 +1077,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Snow_Winter_Moody.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Snow_Winter_Moody.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Snow_Winter_Moody.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Snow_Winter_Moody.jpg"
       }
      }
     },
@@ -1424,10 +1090,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Warm_Earthy_Boho%20%28no%20auto%29.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Warm_Earthy_Boho%20%28no%20auto%29.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Warm_Earthy_Boho%20%28no%20auto%29.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Warm_Earthy_Boho%20%28no%20auto%29.jpg"
       }
      }
     },
@@ -1441,10 +1103,6 @@
       "lake": {
        "image": "samples/modern/Modern%20-%20Warm_Glow.jpg",
        "thumb": "samples/thumbs/modern/Modern%20-%20Warm_Glow.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/modern/Modern%20-%20Warm_Glow.jpg",
-       "thumb": "samples/pehoe/thumbs/modern/Modern%20-%20Warm_Glow.jpg"
       }
      }
     }
@@ -1466,10 +1124,6 @@
       "lake": {
        "image": "samples/personal/Pehoe_2025.jpg",
        "thumb": "samples/thumbs/personal/Pehoe_2025.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/personal/Pehoe_2025.jpg",
-       "thumb": "samples/pehoe/thumbs/personal/Pehoe_2025.jpg"
       }
      }
     },
@@ -1483,10 +1137,6 @@
       "lake": {
        "image": "samples/personal/Pucon_2025.jpg",
        "thumb": "samples/thumbs/personal/Pucon_2025.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/personal/Pucon_2025.jpg",
-       "thumb": "samples/pehoe/thumbs/personal/Pucon_2025.jpg"
       }
      }
     },
@@ -1500,10 +1150,6 @@
       "lake": {
        "image": "samples/personal/Vicuna_2026.jpg",
        "thumb": "samples/thumbs/personal/Vicuna_2026.jpg"
-      },
-      "pehoe": {
-       "image": "samples/pehoe/personal/Vicuna_2026.jpg",
-       "thumb": "samples/pehoe/thumbs/personal/Vicuna_2026.jpg"
       }
      }
     }

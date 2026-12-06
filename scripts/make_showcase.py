@@ -30,10 +30,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_galleries import FAMILIES, KINDS, kind, presets_in
 
 ORIGINAL = "samples/DSC04687_original.jpg"
-# Second sample photo (Lago Pehoé), filed by ingest_renders.py --frame pehoe.
-# Its original is the camera's own RAW decode, not a Lightroom flat export.
-FRAMES = [("lake", "Lake", ORIGINAL, "samples"),
-          ("pehoe", "Pehoé", "samples/pehoe/DSC09289_original.jpg", "samples/pehoe")]
+# Sample photos the viewer can switch between: (id, label, original, root).
+# Only the lake photo is used: its strong colours show the looks best. A second
+# photo is filed with ingest_renders.py --frame <id> and added here.
+FRAMES = [("lake", "Lake", ORIGINAL, "samples")]
 FONTS = "/System/Library/Fonts/"
 EDGE_FONT = FONTS + "Supplemental/DIN Condensed Bold.ttf"
 CAPTION_FONT = FONTS + "Avenir Next Condensed.ttc"

@@ -8,7 +8,7 @@
 |---|---|
 | Anywhere | Andes High Country · Valdivian Rainforest · Coast / Long Exposure *(no auto)* · High Desert · Storm Sky · Alpenglow · Andean Autumn |
 | American Southwest | Sedona Red Rock · Slot Canyon · Sonoran Desert · Grand Canyon Haze |
-| California | Coastal Fog *(no auto)* · Golden Hills · Death Valley |
+| California | Coastal Fog *(no auto)* · Death Valley |
 | Black & white | Red Filter · Orange Filter |
 
 Made for land, not faces. Most looks for people quiet the greens so they don't
@@ -40,18 +40,18 @@ rock in it.
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Death_Valley.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Death_Valley.jpg" width="100%" alt="Death Valley"></a><br><b>Death Valley</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Death_Valley.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Golden_Hills.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Golden_Hills.jpg" width="100%" alt="Golden Hills"></a><br><b>Golden Hills</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Golden_Hills.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Grand_Canyon_Haze.jpg" width="100%" alt="Grand Canyon Haze"></a><br><b>Grand Canyon Haze</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Grand_Canyon_Haze.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20High_Desert.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20High_Desert.jpg" width="100%" alt="High Desert"></a><br><b>High Desert</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20High_Desert.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Sedona_Red_Rock.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Sedona_Red_Rock.jpg" width="100%" alt="Sedona Red Rock"></a><br><b>Sedona Red Rock</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Sedona_Red_Rock.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Sedona_Red_Rock.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Sedona_Red_Rock.jpg" width="100%" alt="Sedona Red Rock"></a><br><b>Sedona Red Rock</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Sedona_Red_Rock.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Slot_Canyon.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Slot_Canyon.jpg" width="100%" alt="Slot Canyon"></a><br><b>Slot Canyon</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Slot_Canyon.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Sonoran_Desert.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Sonoran_Desert.jpg" width="100%" alt="Sonoran Desert"></a><br><b>Sonoran Desert</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Sonoran_Desert.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Storm_Sky.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg" width="100%" alt="Storm Sky"></a><br><b>Storm Sky</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Storm_Sky.xmp">preset&nbsp;.xmp</a></sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Storm_Sky.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Storm_Sky.jpg" width="100%" alt="Storm Sky"></a><br><b>Storm Sky</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Storm_Sky.xmp">preset&nbsp;.xmp</a></sub></td>
 <td width="33%" align="center"><a href="../../samples/landscape/Landscape%20-%20Valdivian_Rainforest.jpg"><img src="../../samples/thumbs/landscape/Landscape%20-%20Valdivian_Rainforest.jpg" width="100%" alt="Valdivian Rainforest"></a><br><b>Valdivian Rainforest</b><br><sub><a href="../../presets/Landscape/Color/Landscape%20-%20Valdivian_Rainforest.xmp">preset&nbsp;.xmp</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
