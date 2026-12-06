@@ -10,8 +10,8 @@ Checks, per file (presets/Personal/ is exempt where marked *):
   - a preset Group matching its top-level folder
   - lives at presets/<group folder>/<Color|Monochrome>/ (Personal/ is flat),
     with the subfolder agreeing with ConvertToGrayscale *
-  - a Name ending "(Hernan)" whose family prefix matches the file name, and a
-    ShortName *
+  - a Name "<code> - <ShortName>" with the code from presets/numbers.json
+    (family letter + 2 digits, never reused), and a ShortName *
   - a UUID of 32 upper-case hex digits, unique across the set (never changed
     once shipped: Lightroom matches presets by it on re-import)
   - WhiteBalance "As Shot" with no WB offset (Vicuna_2026, Pehoe_2025 exempt: Custom WB)
@@ -39,6 +39,7 @@ Exit status: 0 all valid, 1 a preset failed, 2 the check could not run.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import sys
@@ -52,15 +53,11 @@ CRS = "{{{}}}".format(NS["crs"])
 
 # Folder -> the Group baked into each preset. The folder is only for browsing;
 # the Group is what files the preset inside Lightroom.
-GROUPS = {
-    "Fuji": "Fuji - Hernan",
-    "Ilford": "Ilford - Hernan",
-    "Kodak": "Kodak - Hernan",
-    "Leica": "Leica - Hernan",
-    "Landscape": "Landscape - Hernan",
-    "Modern Trends": "Modern Trends - Hernan",
-    "Personal": "Film Simulations - Hernan",
-}
+# Group and number per family live in presets/numbers.json (Lightroom shows
+# "@hstockeb - <n> - <family>" groups and "<code> - <ShortName>" names).
+NUMBERS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                      "..", "presets", "numbers.json"), encoding="utf-8"))
+GROUPS = {folder: fam["group"] for folder, fam in NUMBERS["families"].items()}
 
 # The film & camera simulations. Film has a fixed tonal response, so these carry
 # their own Basic values and must switch Auto Tone off — Auto would replace them.
@@ -259,13 +256,16 @@ def check_one(r: Report, path: str, seen: dict[str, dict[str, list[str]]],
         r.fail(base, "no <crs:Name>")
     else:
         seen["Name"].setdefault(name, []).append(base)
-        if not is_personal:
-            if not name.endswith(" (Hernan)"):
-                r.fail(base, f"Name {name!r} should end with \" (Hernan)\"")
-            prefix = stem.split(" - ")[0]
-            if not name.startswith(prefix + " - "):
-                r.fail(base, f"Name {name!r} does not start with the file's "
-                             f"family {prefix + ' - '!r}")
+        code = NUMBERS["presets"].get(stem)
+        fam_code = NUMBERS["families"].get(top_folder, {}).get("code", "")
+        if code is None:
+            r.fail(base, "no number in presets/numbers.json (add the next free one)")
+        elif not re.fullmatch(rf"{fam_code}\d{{2}}", code):
+            r.fail(base, f"number {code!r} does not belong to family {top_folder!r}")
+        else:
+            short_now = alt_text(desc, "ShortName") or stem
+            if name != f"{code} - {short_now}":
+                r.fail(base, f"Name {name!r} should be {code + ' - ' + short_now!r}")
 
     short = alt_text(desc, "ShortName")
     if not short and not is_personal:

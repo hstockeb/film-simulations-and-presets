@@ -131,7 +131,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Landscape - Slot Canyon (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">S10 - Slot Canyon</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -141,7 +141,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Landscape - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 5 - Landscape</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

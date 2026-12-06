@@ -65,7 +65,7 @@ import it as it is, no need to unzip:
 - **Lightroom Classic:** Develop → Presets panel → **+** → *Import Presets*
 - **Lightroom:** File → *Import Profiles & Presets*
 
-They land in groups named after the family, e.g. *Kodak - Hernan*. Presets
+They land in groups named after the family, e.g. *@hstockeb - 2 - Kodak*, and each look has a number, e.g. *K08 - Kodak Portra 400*. Presets
 imported in Lightroom also sync to Lightroom on your phone.
 
 ## Using them

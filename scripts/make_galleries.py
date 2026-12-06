@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 from typing import NamedTuple
@@ -86,7 +87,9 @@ def meta(path: str) -> tuple[str, bool]:
         li = desc.find(f"crs:{tag}/rdf:Alt/rdf:li", NS)
         return li.text.strip() if li is not None and li.text else ""
 
-    caption = text("ShortName") or text("Name") or os.path.basename(path)
+    # Name is "<code> - <title>" (presets/numbers.json); the caption drops the code.
+    caption = text("ShortName") or re.sub(r"^[A-Z]\d{2} - ", "", text("Name") or "") \
+        or os.path.basename(path)
     return caption, desc.get(CRS + "ConvertToGrayscale") == "True"
 
 

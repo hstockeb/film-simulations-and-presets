@@ -112,7 +112,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Pucon_2025</rdf:li>
+     <rdf:li xml:lang="x-default">P02 - Pucon_2025</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -127,7 +127,7 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Film Simulations - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 7 - Personal</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>

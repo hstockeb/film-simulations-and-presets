@@ -115,7 +115,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fujifilm - Sepia (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">F17 - Fujifilm Sepia</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -125,7 +125,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fuji - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 1 - Fuji</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

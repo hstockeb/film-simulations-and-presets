@@ -130,7 +130,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Modern - Mocha (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">M08 - Mocha (no auto)</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -140,7 +140,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Modern Trends - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 6 - Modern</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

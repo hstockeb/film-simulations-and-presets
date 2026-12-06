@@ -117,7 +117,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Ilford - HP5 Plus (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">I01 - Ilford HP5 Plus</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -127,7 +127,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Ilford - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 3 - Ilford</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

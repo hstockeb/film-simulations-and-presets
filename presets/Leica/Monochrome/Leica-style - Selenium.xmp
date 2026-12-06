@@ -115,7 +115,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Leica-style - Selenium (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">L16 - Leica Selenium</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -125,7 +125,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Leica - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 4 - Leica</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

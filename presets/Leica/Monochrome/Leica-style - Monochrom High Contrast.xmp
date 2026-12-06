@@ -117,7 +117,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Leica-style - Monochrom High Contrast (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">L14 - Leica Monochrom High Contrast</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -127,7 +127,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Leica - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 4 - Leica</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>

@@ -132,7 +132,7 @@
    </crs:ToneCurvePV2012Blue>
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak - CineStill 800T (Hernan)</rdf:li>
+     <rdf:li xml:lang="x-default">K01 - CineStill 800T</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -142,7 +142,7 @@
    </crs:ShortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak - Hernan</rdf:li>
+     <rdf:li xml:lang="x-default">@hstockeb - 2 - Kodak</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Look>
