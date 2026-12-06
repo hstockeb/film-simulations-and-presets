@@ -15,7 +15,9 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 const el = id => document.getElementById(id);
 const compare = el("compare"), after = el("after");
-let looks = [], current = -1, pos = 50;
+let looks = [], current = -1, pos = 50, frames = [], frame = "lake";
+// the image of look L on the chosen sample photo (falls back to the first)
+const pick = (L, k) => ((L.frames || {})[frame] || L)[k];
 
 function setPos(pct) {
   pos = Math.max(0, Math.min(100, pct));
@@ -29,7 +31,7 @@ function show(i, push) {
   if (i < 0 || i >= looks.length || i === current) return;
   current = i;
   const L = looks[i];
-  after.src = ROOT + L.image;
+  after.src = ROOT + pick(L, "image");
   after.alt = L.name;
   el("tag-look").textContent = L.name;
   el("cap-name").textContent = L.name;
@@ -41,8 +43,21 @@ function show(i, push) {
   document.querySelectorAll(".look").forEach(b =>
     b.setAttribute("aria-current", Number(b.dataset.i) === i ? "true" : "false"));
   // warm the cache for the neighbours so stepping through is instant
-  [i - 1, i + 1].forEach(j => { if (looks[j]) new Image().src = ROOT + looks[j].image; });
+  [i - 1, i + 1].forEach(j => { if (looks[j]) new Image().src = ROOT + pick(looks[j], "image"); });
   if (push) history.replaceState(null, "", "#" + L.slug);
+}
+
+function setFrame(id) {
+  const F = frames.find(f => f.id === id);
+  if (!F || id === frame) return;
+  frame = id;
+  el("before").src = ROOT + F.original;
+  document.querySelectorAll("#frames button").forEach(b =>
+    b.setAttribute("aria-pressed", b.dataset.frame === id ? "true" : "false"));
+  document.querySelectorAll(".look").forEach(b => {
+    b.querySelector("img").src = ROOT + pick(looks[Number(b.dataset.i)], "thumb");
+  });
+  const i = current; current = -1; show(i, false);
 }
 
 function slugify(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
@@ -61,6 +76,18 @@ function build(data) {
   el("dl-all").href = ZIP(SECTION.zip);
   el("dl-all").textContent = `Download all ${total} (.zip)`;
   el("before").src = ROOT + data.original;
+  frames = data.frames || [];
+  const fbox = el("frames");
+  if (fbox && frames.length > 1) {
+    for (const F of frames) {
+      const b = make("button", "btn small", F.name);
+      b.type = "button";
+      b.dataset.frame = F.id;
+      b.setAttribute("aria-pressed", F.id === frame ? "true" : "false");
+      b.addEventListener("click", () => setFrame(F.id));
+      fbox.appendChild(b);
+    }
+  }
   const kindName = Object.fromEntries(data.kinds.map(k => [k.id, k.name]));
   const list = el("list");
   for (const k of data.kinds.filter(k => k.id === KIND)) {
@@ -88,7 +115,7 @@ function build(data) {
         b.title = L.name;
         const img = make("img");
         Object.assign(img, { loading: "lazy", decoding: "async", width: 600, height: 400, alt: "" });
-        img.src = ROOT + L.thumb;
+        img.src = ROOT + pick(L, "thumb");
         b.append(img, make("span", null, L.name));
         b.addEventListener("click", () => {
           show(i, true);

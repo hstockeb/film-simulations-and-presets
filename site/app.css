@@ -176,3 +176,6 @@ main.landing { display: block; max-width: 1400px; margin: 0 auto; padding: 32px 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; scroll-behavior: auto !important; }
 }
+.frames { display: flex; gap: 6px; }
+.frames .btn.small { padding: 4px 10px; font-size: 13px; }
+.frames .btn[aria-pressed="true"] { border-color: var(--edge); color: var(--ink); font-weight: 600; }

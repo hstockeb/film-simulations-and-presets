@@ -30,6 +30,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_galleries import FAMILIES, KINDS, kind, presets_in
 
 ORIGINAL = "samples/DSC04687_original.jpg"
+# Second sample photo (Lago Pehoé), filed by ingest_renders.py --frame pehoe.
+# Its original is the camera's own RAW decode, not a Lightroom flat export.
+FRAMES = [("lake", "Lake", ORIGINAL, "samples"),
+          ("pehoe", "Pehoé", "samples/pehoe/DSC09289_original.jpg", "samples/pehoe")]
 FONTS = "/System/Library/Fonts/"
 EDGE_FONT = FONTS + "Supplemental/DIN Condensed Bold.ttf"
 CAPTION_FONT = FONTS + "Avenir Next Condensed.ttc"
@@ -289,9 +293,16 @@ def site_data(items: list[Look], out: str = "site/looks.json") -> str:
                 "image": q(f"samples/{sdir}/{it[3]}.jpg"),
                 "thumb": q(f"samples/thumbs/{sdir}/{it[3]}.jpg"),
                 "preset": q(it[4]),
+                "frames": {fid: {"image": q(f"{root}/{sdir}/{it[3]}.jpg"),
+                                 "thumb": q(f"{root}/thumbs/{sdir}/{it[3]}.jpg")}
+                           for fid, _, _, root in FRAMES
+                           if os.path.exists(f"{root}/{sdir}/{it[3]}.jpg")},
             } for it in fam],
         })
-    data = {"original": q(ORIGINAL), "count": len(items), "summary": split_line(items),
+    data = {"original": q(ORIGINAL),
+            "frames": [{"id": fid, "name": nm, "original": q(orig)}
+                       for fid, nm, orig, _ in FRAMES if os.path.exists(orig)],
+            "count": len(items), "summary": split_line(items),
             "kinds": [{"id": k, "name": n} for k, n in KINDS], "families": fams}
     os.makedirs("site", exist_ok=True)
     with open(out, "w", encoding="utf-8") as fh:
@@ -422,6 +433,7 @@ def section_page(d: str, k: str, title: str, heading: str, card: str, pitch: str
         <div class="edge" id="cap-family"></div>
         <h2 id="cap-name"></h2>
       </div>
+      <div class="frames" id="frames" role="group" aria-label="Sample photo"></div>
       <a class="btn" id="dl-one" download>Download preset (.xmp)</a>
     </div>
     <p class="hint" id="hint">Drag across the photo · <kbd>←</kbd> <kbd>→</kbd> move the divider · <kbd>↑</kbd> <kbd>↓</kbd> step through the looks</p>
