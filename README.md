@@ -89,6 +89,8 @@ two *Personal* presets.
 
 ## About the looks
 
+How the looks are made, measured and checked against film data: [METHODOLOGY.md](METHODOLOGY.md).
+
 Each simulation was researched against film datasheets, labs and photographers'
 notes, then built from scratch. They're interpretations: no manufacturer
 profiles are copied, and film and camera names only say what a look is reaching
